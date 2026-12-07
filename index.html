@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meridian Press — Current Affairs, Tech &amp; AI Visual News</title>
+    <meta
+      name="description"
+      content="Visual-first current affairs, technology advancements, AI breakthroughs, and video dispatches with personalized recommendations."
+    />
+    <meta property="og:title" content="Meridian Press — Current Affairs, Tech &amp; AI Visual News" />
+    <meta
+      property="og:description"
+      content="Visual-first current affairs, technology advancements, AI breakthroughs, and video dispatches with personalized recommendations."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('meridian_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var mode = 'daylight';
+          if (saved === 'aurora') {
+            mode = 'aurora';
+          } else if (saved === 'midnight' || saved === 'dark' || (!saved && prefersDark)) {
+            mode = 'midnight';
+          }
+          document.documentElement.setAttribute('data-theme', mode);
+          if (mode === 'midnight' || mode === 'aurora') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FBF7EE] text-slate-900 dark:bg-[#060A14] dark:text-slate-100 aurora:bg-[#041317] aurora:text-cyan-50 antialiased selection:bg-blue-600 selection:text-white transition-colors duration-500">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
